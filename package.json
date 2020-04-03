@@ -22,16 +22,16 @@
     "packages/*"
   ],
   "scripts": {
-    "start": "yarn workspace parabol-server start",
+    "start": "node init && yarn workspace parabol-server start",
     "heroku-postbuild": "echo 'Skipping build'",
-    "build": "yarn workspace parabol-server build",
-    "build:relay": "yarn workspace parabol-server build:relay",
+    "build": "node init && yarn workspace parabol-server build",
+    "build:relay": "node init && yarn workspace parabol-server build:relay",
     "db:migrate": "yarn workspace parabol-server db:migrate",
     "quickstart": "yarn workspace parabol-server quickstart",
     "postdeploy": "yarn workspace parabol-server postdeploy",
     "debug": "yarn workspace parabol-server debug",
     "debug:prod": "yarn workspace parabol-server debug:prod",
-    "dev": "yarn workspace parabol-server dev",
+    "dev": "node init && yarn workspace parabol-server dev",
     "lint": "lerna run --parallel lint",
     "test": "yarn workspace parabol-cypress test",
     "typecheck": "lerna run --parallel typecheck"
