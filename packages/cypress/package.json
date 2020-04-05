@@ -14,7 +14,7 @@
   },
   "main": "index.js",
   "scripts": {
-    "start": "yarn workspace parabol-server start",
+    "start": "node init && yarn workspace parabol-server start",
     "test": "start-server-and-test start http://localhost:3000 cy:run",
     "cy:run": "cypress run --record --key $CYPRESS_SECRET",
     "precommit": "lint-staged"
